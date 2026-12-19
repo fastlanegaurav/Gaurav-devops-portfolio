@@ -1,4 +1,4 @@
-# Gaurav Kumar Singh — DevOps Portfolio
+Gaurav Kumar Singh — DevOps Portfolio
 
 Modern cloud-native DevOps portfolio showcasing scalable infrastructure engineering, Kubernetes orchestration, CI/CD automation, and AWS cloud architecture.
 
